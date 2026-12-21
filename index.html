@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hassan Sherazi · Computer Engineer</title>
+<meta name="claude:search" content="Portfolio of Hassan Sherazi, a computer engineering master's student in Paderborn, Germany, building LLM apps, data tools and automated tests. Includes an Ask my portfolio search box, six GitHub projects with source links, experience, skills, education and hobbies like guitar, singing, books and travel. Styled as an engineering case-study portfolio.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFFFFF;--panel:#F1F4F9;--ink:#121826;--mute:#5B6578;--line:#DFE4EC;--accent:#2F5BFF;--hl:#E7EDFF;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E131B;--panel:#161D28;--ink:#EBEFF6;--mute:#9AA6B8;--line:#263042;--accent:#7B97FF;--hl:#1E2A44;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0E131B;--panel:#161D28;--ink:#EBEFF6;--mute:#9AA6B8;--line:#263042;--accent:#7B97FF;--hl:#1E2A44;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3{font-family:Manrope,"Helvetica Neue",Arial,sans-serif;margin:0;line-height:1.12}
+a{color:var(--ink);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:64rem;margin:0 auto;padding:0 1.25rem}
+.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding:1rem 0;border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:.6rem;font:800 1.05rem Manrope,sans-serif;text-decoration:none}
+.av{width:2.6rem;height:2.6rem;border-radius:50%;object-fit:cover;object-position:center;flex:none;border:2px solid var(--accent)}
+.logo i{font-style:normal;display:grid;place-items:center;width:2rem;height:2rem;border-radius:.45rem;background:var(--ink);color:var(--bg);font-size:.8rem}
+.top nav{display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center;font-size:.92rem}
+.top nav a{color:var(--mute);text-decoration:none}.top nav a:hover{color:var(--ink)}
+.top button{font:inherit;font-size:.88rem;background:none;border:1px solid var(--line);color:var(--ink);padding:.25rem .8rem;border-radius:2rem;cursor:pointer}
+.band{--bg:#0F1722;--panel:#18222F;--ink:#F2F5FA;--mute:#A9B4C4;--line:#2B3748;--hl:#223044;--accent:#5C7DFF;background:var(--bg);color:var(--ink);box-shadow:0 0 0 100vmax var(--bg);clip-path:inset(0 -100vmax)}
+.hero{padding:4rem 0 3.5rem}
+.kicker{color:var(--mute);font-size:.95rem;margin:0 0 1.1rem}
+.hero h1{font-size:clamp(2.2rem,6.2vw,4.2rem);font-weight:800;letter-spacing:-.03em;max-width:20ch}
+.hero .lead{color:var(--mute);font-size:1.15rem;max-width:40rem;margin:1.4rem 0 0}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.8rem}
+.btn{padding:.65rem 1.15rem;border:1.5px solid var(--ink);border-radius:.45rem;text-decoration:none;font-weight:600;font-size:.95rem}
+.btn:hover{background:var(--hl)}
+.btn.fill{background:var(--ink);color:var(--bg)}.btn.fill:hover{opacity:.85}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:1rem;margin:2.8rem 0 0;padding:0;list-style:none}
+.stats li{background:var(--panel);border:1px solid var(--line);border-radius:.6rem;padding:1.1rem 1.2rem}
+.stats b{display:block;font:800 2.4rem/1 Manrope,sans-serif;letter-spacing:-.03em;color:var(--accent)}
+.stats span{color:var(--mute);font-size:.92rem}
+.path{margin:2.2rem 0 0}
+.path h2{font-size:1.1rem;margin-bottom:.8rem}
+.path ol{display:grid;gap:.8rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));margin:0;padding:0;list-style:none;counter-reset:s}
+.path li{counter-increment:s;padding-left:2.2rem;position:relative}
+.path li::before{content:counter(s);position:absolute;left:0;top:.05rem;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--accent);color:var(--bg);font:700 .8rem/1.5rem Manrope,sans-serif;text-align:center}
+.path a{font-weight:600}.path span{display:block;color:var(--mute);font-size:.9rem}
+.intro{display:grid;gap:1.8rem;grid-template-columns:1fr;align-items:center}
+.intro h1{font-size:clamp(2rem,4.6vw,3.3rem)}
+section{padding:3.8rem 0 .5rem}
+.eyebrow{color:var(--accent);font-weight:600;font-size:.92rem;margin:0 0 .4rem}
+h2.t{font-size:clamp(1.7rem,4.5vw,2.4rem);font-weight:800;letter-spacing:-.025em;margin-bottom:.8rem}
+.sec-p{color:var(--mute);max-width:38rem;margin:0 0 1.6rem}
+.ask{background:var(--panel);border:1px solid var(--line);border-radius:.7rem;padding:1.4rem}
+.ask .badge{display:inline-block;font-size:.8rem;font-weight:600;border:1px solid var(--line);border-radius:2rem;padding:.1rem .7rem;color:var(--mute);margin-bottom:.8rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1rem}
+.chips button{font:inherit;font-size:.88rem;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:2rem;padding:.3rem .85rem;cursor:pointer}
+.chips button:hover{border-color:var(--ink)}
+.row{display:flex;gap:.6rem}
+.row input{flex:1;min-width:0;font:inherit;padding:.65rem .9rem;border:1.5px solid var(--line);border-radius:.45rem;background:var(--bg);color:var(--ink)}
+.row button{font:600 .95rem Inter,sans-serif;padding:.65rem 1.3rem;border:0;border-radius:.45rem;background:var(--accent);color:var(--bg);cursor:pointer}
+#out{margin-top:1.1rem}
+#out .ans{background:var(--bg);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:.4rem;padding:.9rem 1.1rem;margin-bottom:.7rem}
+#out p{margin:0 0 .5rem}#out .src{font-size:.88rem;color:var(--mute);margin:0}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr))}
+.proj{background:var(--panel);border:1px solid var(--line);border-radius:.7rem;padding:1.5rem;display:flex;flex-direction:column}
+.proj .tags{color:var(--mute);font-size:.85rem;margin:0 0 .6rem}
+.proj h3{font-size:1.4rem;font-weight:800;letter-spacing:-.015em;margin-bottom:.6rem}
+.proj p{margin:0 0 1rem;color:var(--mute);font-size:.96rem}
+.facts{display:flex;gap:.5rem;flex-wrap:wrap;margin:0 0 1.2rem;padding:0;list-style:none}
+.facts li{font-size:.82rem;font-weight:500;background:var(--bg);border:1px solid var(--line);border-radius:.35rem;padding:.1rem .55rem}
+.proj .src{margin-top:auto;display:flex;gap:1rem;flex-wrap:wrap;font-weight:600;font-size:.93rem}
+.proj .src a{color:var(--accent)}
+.work{border-top:1px solid var(--line)}
+.work details{border-bottom:1px solid var(--line)}
+.work summary{display:grid;grid-template-columns:2.4rem 1fr auto;gap:.3rem 1rem;align-items:baseline;padding:1.1rem 0;cursor:pointer;list-style:none}
+.work summary::-webkit-details-marker{display:none}
+.work .n{color:var(--mute);font-variant-numeric:tabular-nums}
+.work h3{font-size:1.25rem;font-weight:700}
+.work .org{display:block;color:var(--mute);font:400 .92rem Inter,sans-serif;margin-top:.1rem}
+.work .when{color:var(--mute);font-size:.9rem;text-align:right}
+.work details[open] h3,.work summary:hover h3{text-decoration:underline;text-underline-offset:4px}
+.work ul{margin:0 0 1.3rem 3.4rem;padding-left:1.1rem;max-width:40rem;color:var(--mute)}
+@media(max-width:560px){.work summary{grid-template-columns:2rem 1fr}.work .when{grid-column:2;text-align:left}.work ul{margin-left:2.4rem}}
+.skill{display:grid;gap:.3rem 2rem;padding:1rem 0;border-top:1px solid var(--line)}
+.skill:last-child{border-bottom:1px solid var(--line)}
+.skill h3{font-size:1.05rem}.skill p{margin:0;color:var(--mute)}
+@media(min-width:700px){.skill{grid-template-columns:13rem 1fr}}
+.int{list-style:none;margin:0;padding:0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+.int li{border-left:3px solid var(--accent);padding:.2rem 0 .2rem 1rem}
+.int h3{font-size:1.2rem}.int p{margin:.3rem 0 0;color:var(--mute);font-size:.95rem}
+.two{display:grid;gap:2.5rem;grid-template-columns:1fr}
+@media(min-width:760px){.two{grid-template-columns:1fr 1fr}}
+.two h3{font-size:1.1rem;margin:1.2rem 0 .4rem}.two h3:first-child{margin-top:0}
+.two p{margin:0 0 .6rem;color:var(--mute);font-size:.95rem}
+.two ul{margin:0;padding-left:1.1rem;color:var(--mute);font-size:.95rem}
+.letter{background:var(--ink);color:var(--bg);border-radius:.7rem;padding:2rem 1.6rem;margin-top:4rem}
+.letter h2{font-size:1.8rem;font-weight:800;margin-bottom:.6rem}
+.letter p{margin:0 0 1.2rem;opacity:.85;max-width:36rem}
+.letter .btn{border-color:var(--bg);color:var(--bg)}.letter .btn.fill{background:var(--bg);color:var(--ink)}
+.letter .btn:hover{background:var(--bg);color:var(--ink)}
+footer{margin-top:2.5rem;padding:1.4rem 0 2.5rem;border-top:1px solid var(--line);color:var(--mute);font-size:.9rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+footer a{color:var(--mute)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="band">
+<div class="top">
+<a class="logo" href="#top"><img class="av" src="data:image/jpeg;base64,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" alt="Portrait of Hassan Sherazi" width="40" height="40">Hassan Sherazi</a>
+<nav aria-label="Main"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#beyond">Beyond code</a><a href="#contact">Contact</a></nav>
+</div>
+
+<header class="hero" id="top">
+<div class="intro">
+<div class="intro-text">
+<p class="kicker">Hassan Sherazi · Computer Engineer · M.Sc. student in Paderborn</p>
+<h1>I build LLM apps, data tools and automated tests, with hardware and networks underneath.</h1>
+<p class="lead">Six projects with public source code, five roles across three countries, and a search box that answers questions about my work. Every claim below links to something you can read or check.</p>
+<div class="btns">
+<a class="btn fill" href="#ask">Ask my portfolio</a>
+<a class="btn" href="https://github.com/Hassan1226" target="_blank" rel="noopener">GitHub ↗</a>
+<a class="btn" href="https://www.linkedin.com/in/hasan-sherazi/" target="_blank" rel="noopener">LinkedIn ↗</a>
+</div>
+</div>
+</div>
+<ul class="stats">
+<li><b>9</b><span>public GitHub repositories</span></li>
+<li><b>5</b><span>roles in 3 countries</span></li>
+<li><b>7</b><span>AI, ML and cloud certificates</span></li>
+</ul>
+<div class="path">
+<h2>90-second review path</h2>
+<ol>
+<li><a href="#ask">Ask the portfolio</a><span>Get answers with sources.</span></li>
+<li><a href="#projects">Open the projects</a><span>Each one links to its code.</span></li>
+<li><a href="#experience">Check the experience</a><span>Roles, dates and what I did.</span></li>
+</ol>
+</div>
+</header>
+</div>
+
+<section id="ask">
+<h2 class="t">Ask my portfolio</h2>
+<p class="sec-p">Answers come only from my CV and GitHub projects, and each one points to its source. If I don’t have it, it says so.</p>
+<div class="ask">
+<span class="badge">Retrieval only · runs in your browser</span>
+<div class="chips" id="chips">
+<button type="button">What LLM work has Hassan done?</button>
+<button type="button">Does he have testing experience?</button>
+<button type="button">Which projects use SQL?</button>
+<button type="button">What does he do outside work?</button>
+</div>
+<form class="row" id="f" onsubmit="return false">
+<input id="q" type="text" placeholder="Ask about skills, projects or experience" aria-label="Ask a question about Hassan’s work" autocomplete="off">
+<button id="go" type="submit">Ask</button>
+</form>
+<div id="out" aria-live="polite"></div>
+</div>
+</section>
+
+<section id="projects">
+<p class="eyebrow">Projects as evidence</p>
+<h2 class="t">Six projects. Open to audit.</h2>
+<p class="sec-p">Each card links to the repository, so you can read the code behind the claim.</p>
+<div class="grid">
+<article class="proj"><p class="tags">Data analysis · Python</p><h3>Behavior Pattern Analysis</h3><p>A lightweight Python tool that spots unusual drops in a horse’s feeding activity against its own baseline. It accounts for feed availability, episode length and missing sensor readings.</p><ul class="facts"><li>Per-animal baseline</li><li>Handles missing data</li><li>CSV export</li></ul><div class="src"><a href="https://github.com/Hassan1226/Behavior_Pattern_Analysis" target="_blank" rel="noopener">Source ↗</a></div></article>
+<article class="proj"><p class="tags">Dashboard · Streamlit</p><h3>Sales Dashboard</h3><p>An interactive dashboard that visualizes customer and product performance.</p><ul class="facts"><li>Streamlit</li><li>Plotly</li><li>Interactive</li></ul><div class="src"><a href="https://github.com/Hassan1226/Sales-Dashboard" target="_blank" rel="noopener">Source ↗</a></div></article>
+<article class="proj"><p class="tags">Analytics · SQL Server</p><h3>Data Analytics with SQL Server</h3><p>Exploratory and advanced analysis with detailed customer and product business reports.</p><ul class="facts"><li>EDA</li><li>Segmentation</li><li>Part-to-whole</li><li>Cumulative</li></ul><div class="src"><a href="https://github.com/Hassan1226/Data-Analytics-Project-using-SQL-Server" target="_blank" rel="noopener">Source ↗</a></div></article>
+<article class="proj"><p class="tags">Data engineering · SQL Server</p><h3>SQL Data Warehouse</h3><p>A data warehouse built from scratch with SQL Server.</p><ul class="facts"><li>SQL Server</li><li>T-SQL</li></ul><div class="src"><a href="https://github.com/Hassan1226/sql-data-warehouse-project" target="_blank" rel="noopener">Source ↗</a></div></article>
+<article class="proj"><p class="tags">Quality · Python</p><h3>Playwright Automation Testing</h3><p>Automated browser tests with Python Playwright, run in a CI/CD pipeline, plus a Copilot-assisted version.</p><ul class="facts"><li>Playwright</li><li>CI/CD</li><li>3 repos</li></ul><div class="src"><a href="https://github.com/Hassan1226/CI-CD-Pipeline-AutomationTesting" target="_blank" rel="noopener">CI/CD ↗</a><a href="https://github.com/Hassan1226/Automation-Testing-using-Playwright" target="_blank" rel="noopener">Playwright ↗</a><a href="https://github.com/Hassan1226/Automation-Testing-using-Playwright-and-Copilot" target="_blank" rel="noopener">Copilot ↗</a></div></article>
+<article class="proj"><p class="tags">Networking · Python</p><h3>Advanced Networks &amp; Systems Labs</h3><p>Lab work implementing a network topology in Mininet, then a fat-tree topology with routing.</p><ul class="facts"><li>Mininet</li><li>Fat-tree</li><li>Routing</li></ul><div class="src"><a href="https://github.com/Hassan1226/AdvanceNetworksandsystems_Lab01" target="_blank" rel="noopener">Lab 01 ↗</a><a href="https://github.com/Hassan1226/AdvanceNetworksandsystems_Lab02" target="_blank" rel="noopener">Lab 02 ↗</a></div></article>
+</div>
+</section>
+
+<section id="experience">
+<p class="eyebrow">Where I’ve worked</p>
+<h2 class="t">Experience</h2>
+<div class="work">
+<details open><summary><span class="n">01</span><span><h3>Fulfillment Center Associate</h3><span class="org">Amazon, Germany</span></span><span class="when">Sep – Dec 2025</span></summary>
+<ul><li>Managed inventory and product placement in a high-volume fulfillment center.</li><li>Identified, logged and reported damaged products to keep quality standards.</li><li>Balanced demanding shifts with M.Sc. coursework.</li></ul></details>
+<details><summary><span class="n">02</span><span><h3>Network Trainee</h3><span class="org">Ufone, Islamabad</span></span><span class="when">May – Oct 2024</span></summary>
+<ul><li>Built a foundation in telecom networking, IP addressing, subnetting and architecture.</li><li>Configured routing and switching protocols to improve data flow.</li><li>Helped monitor infrastructure for high availability.</li></ul></details>
+<details><summary><span class="n">03</span><span><h3>Junior AI Developer</h3><span class="org">Alright Tech Limited, Pakistan</span></span><span class="when">Nov 2023 – Apr 2024</span></summary>
+<ul><li>Built and deployed context-aware apps using LLMs such as GPT.</li><li>Created NLP systems for sentiment analysis, language understanding and customer bots.</li><li>Raised output accuracy with prompt engineering.</li><li>Designed interactive frontends in Streamlit.</li></ul></details>
+<details><summary><span class="n">04</span><span><h3>Project Leader Trainer</h3><span class="org">Silverlight Research Network, London (remote)</span></span><span class="when">Jan – Mar 2024</span></summary>
+<ul><li>Trained and onboarded external agencies on expert-network sourcing.</li><li>Showed them how to find specialized experts through social media under tight deadlines.</li></ul></details>
+<details><summary><span class="n">05</span><span><h3>Technical Assistant</h3><span class="org">PTCL, Pakistan</span></span><span class="when">Sep – Oct 2022</span></summary>
+<ul><li>Gave technical support and troubleshooting in the Linux operating team.</li><li>Helped maintain core Linux-based systems.</li></ul></details>
+</div>
+</section>
+
+<section id="skills">
+<h2 class="t">Skills</h2>
+<div class="skill"><h3>Languages</h3><p>Python, C/C++, Streamlit, SQL</p></div>
+<div class="skill"><h3>AI &amp; NLP</h3><p>OpenAI, Google PaLM, Llama 2, NLP, prompt engineering</p></div>
+<div class="skill"><h3>Testing</h3><p>Python Playwright, CI/CD pipeline testing, API testing</p></div>
+<div class="skill"><h3>Hardware</h3><p>CMOS logic, circuit analysis and sizing</p></div>
+<div class="skill"><h3>Systems &amp; networks</h3><p>Linux, routing and switching, subnetting, Mininet</p></div>
+<div class="skill"><h3>Working with people</h3><p>Problem solving under pressure, leadership, training, teamwork, technical writing, Trello</p></div>
+</section>
+
+<section id="beyond">
+<h2 class="t">A few other interests</h2>
+<ul class="int">
+<li><h3>Guitar &amp; singing</h3><p>I play guitar and sing whenever I can.</p></li>
+<li><h3>Books</h3><p>Reading keeps me curious.</p></li>
+<li><h3>Travelling</h3><p>New places, new people, new ways of seeing things.</p></li>
+</ul>
+</section>
+
+<section id="education">
+<h2 class="t">Education &amp; certifications</h2>
+<div class="two">
+<div>
+<h3>M.Sc. Computer Engineering</h3><p>University of Paderborn, Germany · April 2025 – present</p>
+<h3>B.Sc. Computer Engineering</h3><p>National University of Technology, Islamabad · 2019 – 2023</p>
+<h3>Languages</h3><p>English C1 · German A1</p>
+</div>
+<div>
+<h3>AI &amp; machine learning</h3>
+<ul><li>Generative AI with Large Language Models (2023)</li><li>Introduction to Large Language Models (2023)</li><li>NLP with Attention Models (2024)</li><li>NLP with Classification and Vector Spaces (2023)</li><li>Introduction to NLP (2023)</li><li>Machine Learning with Python (2023)</li></ul>
+<h3>Cloud &amp; project management</h3>
+<ul><li>AWS Certified Cloud Practitioner (2023)</li><li>Foundations of Project Management (2024)</li><li>Personal Development Program (2022)</li></ul>
+</div>
+</div>
+</section>
+
+<section id="contact" style="padding-top:0">
+<div class="letter">
+<h2>Let’s work together</h2>
+<p>I’m looking for engineering and working-student roles in software, AI, testing and embedded systems. Write to me, I reply.</p>
+<div class="btns" style="margin-top:0">
+<a class="btn fill" href="mailto:hassan.sherazi.shah@gmail.com">hassan.sherazi.shah@gmail.com</a>
+<a class="btn" href="tel:+4915756321680">+49 1575 6321680</a>
+<a class="btn" href="https://www.linkedin.com/in/hasan-sherazi/" target="_blank" rel="noopener">LinkedIn ↗</a>
+</div>
+</div>
+</section>
+
+<footer><span><b>Hassan Sherazi</b> · Computer Engineer · Paderborn, Germany</span><span><a href="mailto:hassan.sherazi.shah@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/hasan-sherazi/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/Hassan1226" target="_blank" rel="noopener">GitHub</a></span></footer>
+</div>
+<script>
+(function(){
+
+var G='https://github.com/Hassan1226';
+var KB=[
+{k:'llm llms gpt openai palm llama nlp ai language model sentiment chatbot bot prompt streamlit generative',a:'At Alright Tech (Nov 2023 – Apr 2024) I built and deployed context-aware apps with LLMs such as GPT, NLP systems for sentiment analysis and customer bots, and Streamlit frontends. I improved accuracy through prompt engineering.',s:[['Experience','#experience'],['Skills','#skills']]},
+{k:'test testing tests playwright automation ci cd pipeline api quality qa',a:'I have three public repositories on automated testing with Python Playwright, including a CI/CD pipeline setup and a Copilot-assisted version. API testing is also on my skills list.',s:[['Playwright projects','#projects'],['GitHub',G]]},
+{k:'sql database data warehouse analytics eda server tsql dashboard sales',a:'Two projects use SQL Server: a data analytics project (EDA, segmentation, part-to-whole and business reports) and a data warehouse built from scratch. I also built a Streamlit and Plotly sales dashboard.',s:[['Projects','#projects']]},
+{k:'horse behavior behaviour pattern sensor feeding python csv analysis',a:'Behavior Pattern Analysis is a lightweight Python tool that flags unusual drops in a horse’s feeding activity against its own baseline, handles missing sensor readings and exports flagged episodes to CSV.',s:[['Source','https://github.com/Hassan1226/Behavior_Pattern_Analysis']]},
+{k:'network networks networking routing switching subnetting mininet topology telecom ufone ip fat tree linux',a:'I was a Network Trainee at Ufone (May – Oct 2024), working on IP addressing, subnetting, routing and switching. In my M.Sc. labs I built topologies in Mininet, including a fat-tree with routing. I also did Linux support at PTCL.',s:[['Experience','#experience'],['Network labs','#projects']]},
+{k:'hardware cmos circuit design chip embedded co-design codesign',a:'My hardware skills are CMOS logic and circuit analysis and sizing, and my M.Sc. focuses on hardware-software co-design and system optimization.',s:[['Skills','#skills'],['Education','#education']]},
+{k:'education degree university study studying master masters msc bsc bachelor paderborn school',a:'I’m studying for an M.Sc. in Computer Engineering at the University of Paderborn (since April 2025) and hold a B.Sc. in Computer Engineering from the National University of Technology, Islamabad (2019 – 2023).',s:[['Education','#education']]},
+{k:'certificate certificates certification certifications aws cloud course courses coursera',a:'I hold the AWS Certified Cloud Practitioner (2023) plus six AI and ML certificates on LLMs, generative AI, NLP and machine learning with Python, and a project management foundation certificate.',s:[['Certifications','#education']]},
+{k:'language languages english german speak',a:'English at C1 level and German at A1 level, which I’m learning while living in Germany.',s:[['Education','#education']]},
+{k:'hobby hobbies interests outside guitar sing singing music book books read reading travel travelling fun',a:'Outside work I play guitar and sing, read books and love travelling.',s:[['Beyond the screen','#beyond']]},
+{k:'contact email hire hiring available availability job work phone reach linkedin',a:'I’m looking for engineering and working-student roles in software, AI, testing and embedded systems. You can reach me at hassan.sherazi.shah@gmail.com.',s:[['Contact','#contact']]},
+{k:'lead leadership train training manage management teach agency agencies silverlight project',a:'At Silverlight Research Network (Jan – Mar 2024) I trained and onboarded external agencies on expert-network sourcing, working to tight deadlines. My skills also include project management with Trello.',s:[['Experience','#experience']]},
+{k:'amazon warehouse germany fulfillment job inventory',a:'From Sep to Dec 2025 I worked at an Amazon fulfillment center in Germany, managing inventory and reporting damaged products while keeping up with my M.Sc. coursework.',s:[['Experience','#experience']]},
+{k:'github code repo repos repository repositories source projects portfolio built build',a:'I have nine public repositories on data analysis, dashboards, SQL, automated testing and networks. The six project cards above link to them.',s:[['Projects','#projects'],['GitHub',G]]},
+{k:'skills skill stack tools technologies python c++ programming',a:'My stack includes Python, C/C++, SQL and Streamlit, LLM tooling (OpenAI, Google PaLM, Llama 2), Playwright for testing, Linux and networking.',s:[['Skills','#skills']]}
+];
+var out=document.getElementById('out'),q=document.getElementById('q');
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e}
+function ask(text){
+text=(text||'').trim();if(!text)return;out.textContent='';
+var w=(text.toLowerCase().match(/[a-z0-9+#]+/g)||[]).filter(function(x){return x.length>1});
+var r=KB.map(function(e){var ks=e.k.split(' '),n=0;
+w.forEach(function(x){if(ks.some(function(k){return k===x||(x.length>3&&k.length>3&&(k.indexOf(x)===0||x.indexOf(k)===0))}))n++});
+return[n,e]}).filter(function(x){return x[0]>0}).sort(function(a,b){return b[0]-a[0]}).slice(0,2);
+if(!r.length){var d=el('div','ans');d.appendChild(el('p','','I don’t have that in my portfolio, so I won’t guess. Try asking about LLM work, testing, SQL, networking, education, certificates or hobbies.'));d.appendChild(el('p','src','No source found'));out.appendChild(d);return}
+r.forEach(function(x){var d=el('div','ans');d.appendChild(el('p','',x[1].a));var p=el('p','src','Sources: ');
+x[1].s.forEach(function(s,i){if(i)p.appendChild(document.createTextNode(' · '));var a=el('a','',s[0]+(s[1].indexOf('http')===0?' ↗':''));a.href=s[1];if(s[1].indexOf('http')===0){a.target='_blank';a.rel='noopener'}p.appendChild(a)});
+d.appendChild(p);out.appendChild(d)})}
+document.getElementById('f').addEventListener('submit',function(){ask(q.value)});
+document.getElementById('chips').addEventListener('click',function(e){if(e.target.tagName==='BUTTON'){q.value=e.target.textContent;ask(q.value)}});
+})();
+</script>
+</body>
+</html>
