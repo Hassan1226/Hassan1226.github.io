@@ -9,10 +9,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#FFFFFF;--panel:#F1F4F9;--ink:#121826;--mute:#5B6578;--line:#DFE4EC;--accent:#2F5BFF;--hl:#E7EDFF;color-scheme:light;
+:root{--bg:#0F1722;--panel:#18222F;--ink:#F2F5FA;--mute:#A9B4C4;--line:#2B3748;--accent:#5C7DFF;--hl:#223044;color-scheme:dark;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E131B;--panel:#161D28;--ink:#EBEFF6;--mute:#9AA6B8;--line:#263042;--accent:#7B97FF;--hl:#1E2A44;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0E131B;--panel:#161D28;--ink:#EBEFF6;--mute:#9AA6B8;--line:#263042;--accent:#7B97FF;--hl:#1E2A44;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1722;--panel:#18222F;--ink:#F2F5FA;--mute:#A9B4C4;--line:#2B3748;--accent:#5C7DFF;--hl:#223044;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0F1722;--panel:#18222F;--ink:#F2F5FA;--mute:#A9B4C4;--line:#2B3748;--accent:#5C7DFF;--hl:#223044;color-scheme:dark}
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -95,11 +95,9 @@ h2.t{font-size:clamp(1.7rem,4.5vw,2.4rem);font-weight:800;letter-spacing:-.025em
 .two h3{font-size:1.1rem;margin:1.2rem 0 .4rem}.two h3:first-child{margin-top:0}
 .two p{margin:0 0 .6rem;color:var(--mute);font-size:.95rem}
 .two ul{margin:0;padding-left:1.1rem;color:var(--mute);font-size:.95rem}
-.letter{background:var(--ink);color:var(--bg);border-radius:.7rem;padding:2rem 1.6rem;margin-top:4rem}
+.letter{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:.7rem;padding:2rem 1.6rem;margin-top:4rem}
 .letter h2{font-size:1.8rem;font-weight:800;margin-bottom:.6rem}
 .letter p{margin:0 0 1.2rem;opacity:.85;max-width:36rem}
-.letter .btn{border-color:var(--bg);color:var(--bg)}.letter .btn.fill{background:var(--bg);color:var(--ink)}
-.letter .btn:hover{background:var(--bg);color:var(--ink)}
 footer{margin-top:2.5rem;padding:1.4rem 0 2.5rem;border-top:1px solid var(--line);color:var(--mute);font-size:.9rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 footer a{color:var(--mute)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
